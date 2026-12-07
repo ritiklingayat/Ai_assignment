@@ -1,0 +1,38 @@
+[
+  {
+    "doc_id": "VIL-SOP-001",
+    "title": "Vilican Standard Import Classification & Duty Sign-Off SOP",
+    "category": "Internal SOP",
+    "last_updated": "2026-10-15",
+    "owner": "Vilican Trade Compliance Team",
+    "summary": "Mandatory 4-step internal workflow before issuing Purchase Order (PO) or approving supplier proforma invoice.",
+    "content": "1. Collect supplier datasheet, BOM/material composition, and photos before PO release. 2. Run HSN & regulatory check via Import AI Assistant and cross-verify 8-digit ITC-HS on ICEGATE Trade Guide. 3. Flag any BIS, WPC, CDSCO, or EPR dependency to Compliance Lead at least 30 days prior to ETD — never dispatch goods without active BIS R-number or WPC ETA. 4. Use CIF INR value (Exchange Rate = CBIC notified rate + 2% buffer for internal landed-cost budgeting) and send signed Classification Brief to CHA (Customs House Agent)."
+  },
+  {
+    "doc_id": "VIL-LOG-2026-042",
+    "title": "Past Clearance Precedent: 18650 Li-Ion Battery Packs (Nhava Sheva)",
+    "category": "Past Shipment Log",
+    "last_updated": "2026-09-22",
+    "owner": "Vilican Logistics - West Port",
+    "summary": "Nhava Sheva (INNSA1) clearance note for Lithium-ion packs under HSN 85076000.",
+    "content": "Shipment #VIL-IMP-409 (Shenzhen -> Nhava Sheva): Customs RMS raised query on UN38.3 summary and BIS IS 16046 marking on outer carton. Delay of 4 days avoided once supplier provided updated BIS R-number sticker photos and CPCB EPR certificate. Effective duty paid: 20% BCD + 2% SWS (10% of BCD) + 18% IGST = 43.96% total effective duty on CIF. Note: Ensure invoice clearly separates battery pack from charger/cable if shipped together."
+  },
+  {
+    "doc_id": "VIL-LOG-2026-058",
+    "title": "Past Clearance Precedent: Bare PCBs vs Populated PCBA (Bengaluru ACC)",
+    "category": "Past Shipment Log",
+    "last_updated": "2026-11-03",
+    "owner": "Vilican Electronics Sourcing",
+    "summary": "Bengaluru Air Cargo (INBLR4) valuation & HSN split guidance for PCB vs PCBA.",
+    "content": "Shipment #VIL-IMP-512: Supplier billed both bare FR4 boards and assembled Wi-Fi controller PCBAs under 85340000. Bengaluru Customs reclassified populated boards with ESP32 modules to 85176290/85177990 and requested WPC ETA for the Wi-Fi module. Lesson for Vilican staff: Always split invoice line items into (a) Bare PCBs -> 85340000 (0% BCD) and (b) Populated PCBA / RF modules -> parent apparatus heading + attach WPC ETA."
+  },
+  {
+    "doc_id": "VIL-FIN-004",
+    "title": "Vilican Landed Cost & Duty Buffer Policy",
+    "category": "Finance & Pricing Policy",
+    "last_updated": "2026-08-30",
+    "owner": "Vilican Finance Desk",
+    "summary": "Standard formula used by Vilican procurement for pre-import landed cost estimation.",
+    "content": "Under Indian Customs valuation, Assessable Value (AV) equals CIF value (FOB + Freight + Insurance; if insurance is not separately specified, add 1.125% of FOB; if air freight exceeds 20% of FOB, cap air freight at 20% of FOB per Customs Valuation Rules). Duty calculation order: (1) BCD = AV * BCD%; (2) SWS = 10% of BCD (unless exempted); (3) AIDC = AV * AIDC% (if applicable); (4) IGST Base = AV + BCD + SWS + AIDC; (5) IGST = IGST Base * IGST%. Note: IGST paid at import is eligible for GST Input Tax Credit (ITC) for Vilican's GSTIN, whereas BCD and SWS are direct landed cost."
+  }
+]

@@ -1,0 +1,264 @@
+[
+  {
+    "hsn_code": "85076000",
+    "chapter": "85",
+    "description": "Lithium-ion electric accumulators (batteries & battery packs)",
+    "keywords": ["lithium", "li-ion", "battery", "batteries", "accumulator", "power bank", "ev battery", "cell", "18650"],
+    "duty_structure": {
+      "bcd_percent": 20.0,
+      "sws_percent_on_bcd": 10.0,
+      "aidc_percent": 0.0,
+      "igst_percent": 18.0,
+      "concessional_note": "EV/ACC cell manufacturing capital goods or specific cells may qualify for concessional BCD under CBIC Notification No. 50/2017-Customs (as amended) subject to IGCR rules."
+    },
+    "import_policy": "Free (Subject to Mandatory Regulatory Compliance)",
+    "restrictions_and_notes": [
+      "BIS CRS Registration (IS 16046 Part 1/2) is mandatory prior to import for secondary lithium cells/batteries used in portable applications.",
+      "CPCB Extended Producer Responsibility (EPR) registration under Battery Waste Management Rules, 2022 is required for battery importers.",
+      "Dangerous Goods (UN 3480 / UN 3481) IATA/IMDG packing, MSDS, and UN38.3 test summary required for air/sea freight.",
+      "Power banks fall under 8507.60.00 / 8504 and also trigger BIS IS 13252 / IS 16046 checks."
+    ],
+    "key_documents": [
+      "Commercial Invoice & Detailed Packing List (mentioning cell chemistry, Wh rating, and net weight)",
+      "Bill of Lading (BL) / Air Waybill (AWB) with DG declaration",
+      "Valid BIS CRS Registration Certificate & test report reference",
+      "CPCB Battery EPR Registration Certificate",
+      "UN 38.3 Test Summary & Material Safety Data Sheet (MSDS)",
+      "Certificate of Origin (COO) if claiming FTA/PTA preferential duty (e.g., ASEAN / Korea / Japan)"
+    ],
+    "verification_steps": [
+      "Verify 8-digit HSN 85076000 and current BCD/SWS/IGST on ICEGATE Trade Guide (https://www.old.icegate.gov.in/Webappl/Trade-Guide-on-Imports).",
+      "Check CBIC Notification No. 50/2017-Customs & recent Finance Act amendments on CBIC Customs Tariff portal for Lithium-ion cell exemptions.",
+      "Confirm ITC-HS Policy Conditions for Chapter 85 on DGFT ITC-HS portal (https://www.dgft.gov.in).",
+      "Validate supplier's BIS R-number status on the BIS CRS portal (https://www.crsbis.in/BIS/)."
+    ],
+    "source_citations": ["CBIC Customs Tariff Ch. 85", "CBIC Notification 50/2017-Cus", "DGFT ITC-HS Ch. 85", "MeitY / BIS CRS Order"]
+  },
+  {
+    "hsn_code": "85176290",
+    "chapter": "85",
+    "description": "Machines for reception, conversion and transmission or regeneration of voice, images or other data (Bluetooth/Wi-Fi IoT modules, routers, gateways, smart wearables)",
+    "keywords": ["bluetooth", "wifi", "wi-fi", "iot", "router", "gateway", "rf module", "wireless", "transceiver", "esp32", "smartwatch", "modem"],
+    "duty_structure": {
+      "bcd_percent": 20.0,
+      "sws_percent_on_bcd": 10.0,
+      "aidc_percent": 0.0,
+      "igst_percent": 18.0,
+      "concessional_note": "Certain telecom/networking sub-assemblies or ITA-1 bound items may attract 0% or 10% BCD depending on exact sub-heading (e.g., 8517.62.90 vs 8517.79); verify exact technical function against CBIC Notification 57/2017-Customs."
+    },
+    "import_policy": "Restricted / Conditionally Free (WPC ETA Mandatory)",
+    "restrictions_and_notes": [
+      "WPC (Wireless Planning & Coordination) Equipment Type Approval (ETA) is mandatory for all RF/Bluetooth/Wi-Fi devices operating in de-licensed bands (2.4 GHz / 5 GHz).",
+      "Certain telecom equipment falls under MTCTE (Mandatory Testing and Certification of Telecom Equipment) by TEC.",
+      "BIS CRS registration applies if the device is a standalone IT/consumer electronic product (e.g., wireless router/smart speaker under IS 13252).",
+      "Check DGFT policy conditions for telecom security / trusted source requirements."
+    ],
+    "key_documents": [
+      "Commercial Invoice & Packing List (with exact model number, frequency band, and transmit power)",
+      "Bill of Lading / Air Waybill",
+      "WPC ETA Certificate (from Saral Sanchar portal) matching exact model & OEM",
+      "RF Test Report from accredited lab (supporting WPC ETA)",
+      "TEC MTCTE Certificate (if applicable to product category)",
+      "Technical Datasheet & Product Manual"
+    ],
+    "verification_steps": [
+      "Confirm sub-classification between 85176290 (complete apparatus) and 85177990 (parts) on ICEGATE Trade Guide.",
+      "Verify WPC ETA requirement & de-licensed frequency band rules on WPC / Saral Sanchar portal (https://saralsanchar.gov.in).",
+      "Check CBIC Notification No. 57/2017-Customs (IT/Telecom BCD schedule) for exact rate applicability.",
+      "Cross-check TEC MTCTE mandatory phase list on https://www.mtcte.tec.gov.in."
+    ],
+    "source_citations": ["CBIC Notification 57/2017-Cus", "WPC / DoT Saral Sanchar Guidelines", "DGFT ITC-HS 8517", "TEC MTCTE Schedule"]
+  },
+  {
+    "hsn_code": "85044090",
+    "chapter": "85",
+    "description": "Static converters, LED drivers, SMPS power supplies, AC-DC adapters, solar inverters",
+    "keywords": ["led driver", "power supply", "smps", "adapter", "charger", "inverter", "converter", "rectifier", "ups"],
+    "duty_structure": {
+      "bcd_percent": 15.0,
+      "sws_percent_on_bcd": 10.0,
+      "aidc_percent": 0.0,
+      "igst_percent": 18.0,
+      "concessional_note": "Verify exact sub-heading: chargers/adapters for mobile phones or solar inverters can have specific BCD rates (15% or 20% depending on item and CBIC notifications)."
+    },
+    "import_policy": "Free (Subject to BIS CRS & RoHS/E-Waste)",
+    "restrictions_and_notes": [
+      "BIS CRS mandatory for LED drivers (IS 15885 Part 2/Sec 13), IT power adapters (IS 13252), and Audio/Video power adapters (IS 616).",
+      "Solar grid-tie inverters (often 85044090) require BIS certification under IS 16221 / IS 16169 as notified by MNRE.",
+      "CPCB E-Waste Management Rules EPR authorization applies to covered electrical & electronic equipment."
+    ],
+    "key_documents": [
+      "Commercial Invoice & Packing List (specifying input/output voltage, wattage, and application)",
+      "Bill of Lading / Air Waybill",
+      "BIS CRS Certificate & R-number marking proof on product label",
+      "Technical Datasheet & Schematic / Application declaration",
+      "CPCB E-Waste EPR Registration (if applicable)"
+    ],
+    "verification_steps": [
+      "Look up 85044090 vs 85044010/85044030 on ICEGATE Trade Guide to confirm exact product mapping.",
+      "Check BIS CRS product list at https://www.crsbis.in to confirm whether wattage/application triggers mandatory registration.",
+      "Review recent Union Budget / CBIC Customs notifications for solar inverters and EV chargers."
+    ],
+    "source_citations": ["CBIC Customs Tariff Ch. 85", "BIS CRS Compulsory Registration Order", "MNRE Solar Inverter QCO"]
+  },
+  {
+    "hsn_code": "84818090",
+    "chapter": "84",
+    "description": "Industrial taps, cocks, valves and similar appliances for pipes, boiler shells, tanks, vats (solenoid valves, ball valves, pressure-reducing valves)",
+    "keywords": ["valve", "solenoid valve", "ball valve", "butterfly valve", "industrial valve", "pneumatic valve", "hydraulic valve", "check valve"],
+    "duty_structure": {
+      "bcd_percent": 7.5,
+      "sws_percent_on_bcd": 10.0,
+      "aidc_percent": 0.0,
+      "igst_percent": 18.0,
+      "concessional_note": "Verify specific 8-digit split: 84818010 (taps/cocks of iron/steel), 84818020 (non-ferrous), 84818030 (industrial valves), 84818090 (other). Standard industrial BCD is typically 7.5% (10% for select domestic/sanitary fittings)."
+    },
+    "import_policy": "Free",
+    "restrictions_and_notes": [
+      "Verify whether the valve is for general industrial machinery (7.5% BCD) vs sanitary/plumbing use or automotive use (which may differ in sub-heading).",
+      "Check Steel/Metal Quality Control Orders (QCOs) only if raw castings/forgings are imported separately; finished industrial valves under 8481 are generally Free.",
+      "If part of pressurized boiler equipment, IBR (Indian Boiler Regulations) Form III-C inspection certificate may be required by end user."
+    ],
+    "key_documents": [
+      "Commercial Invoice & Packing List (mentioning material grade e.g. SS316/Brass, pressure rating, and end-use)",
+      "Bill of Lading / Air Waybill",
+      "Manufacturer Test Certificate / Material Datasheet",
+      "End-Use Declaration (industrial machinery vs domestic plumbing)",
+      "Certificate of Origin (if claiming FTA benefit)"
+    ],
+    "verification_steps": [
+      "Check exact 8-digit classification under 8481 (e.g., 84812000 for oleohydraulic/pneumatic valves vs 84818030 industrial valves) on ICEGATE.",
+      "Verify current BCD and IGST rates on CBIC Customs Tariff Chapter 84.",
+      "Confirm no anti-dumping duty (ADD) applies to specific valve assemblies from origin country via DGTR / CBIC ADD circulars."
+    ],
+    "source_citations": ["CBIC Customs Tariff Ch. 84", "DGFT ITC-HS 8481", "ICEGATE Trade Guide"]
+  },
+  {
+    "hsn_code": "85414300",
+    "chapter": "85",
+    "description": "Photovoltaic cells assembled in modules or made up into panels (Solar PV Modules)",
+    "keywords": ["solar panel", "solar module", "pv module", "photovoltaic", "solar cell", "monocrystalline", "bifacial"],
+    "duty_structure": {
+      "bcd_percent": 40.0,
+      "sws_percent_on_bcd": 10.0,
+      "aidc_percent": 0.0,
+      "igst_percent": 12.0,
+      "concessional_note": "Solar PV modules (85414300) attract 40% BCD (solar cells under 85414200 attract 25% BCD). Check MNRE / CBIC notifications for project import or concessional exemptions if applicable."
+    },
+    "import_policy": "Free (Subject to ALMM & BIS QCO)",
+    "restrictions_and_notes": [
+      "BIS Registration under IS 14286 / IS 61730 (Solar Photovoltaics, Systems, Devices and Components Goods Order) is mandatory.",
+      "ALMM (Approved List of Models and Manufacturers) by MNRE restricts use in government/subsidized/open-access projects unless listed.",
+      "Verify IGST rate (12% for specified renewable energy devices under GST Notification 08/2021-Integrated Tax Rate)."
+    ],
+    "key_documents": [
+      "Commercial Invoice & Packing List (mentioning Watt-peak capacity, cell count, and serial range)",
+      "Bill of Lading / Air Waybill",
+      "BIS CRS / ISI Certificate under Solar PV QCO",
+      "MNRE ALMM Enlistment Confirmation (if for covered projects)",
+      "Flash Test Report & Factory Calibration Certificate"
+    ],
+    "verification_steps": [
+      "Verify 85414300 (modules) vs 85414200 (unassembled cells) on ICEGATE Trade Guide.",
+      "Confirm latest BCD (40% vs 25%) and IGST (12%) notifications on CBIC portal.",
+      "Check ALMM status and BIS validity on MNRE & BIS portals prior to shipment."
+    ],
+    "source_citations": ["CBIC Customs Tariff 8541", "MNRE Solar PV QCO & ALMM Order", "GST Notification 08/2021-ITR"]
+  },
+  {
+    "hsn_code": "90189099",
+    "chapter": "90",
+    "description": "Instruments and appliances used in medical, surgical, dental or veterinary sciences (Diagnostic monitors, infusion pumps, medical devices)",
+    "keywords": ["medical device", "diagnostic", "patient monitor", "infusion pump", "surgical", "oximeter", "ultrasound", "ecg", "healthcare"],
+    "duty_structure": {
+      "bcd_percent": 7.5,
+      "sws_percent_on_bcd": 10.0,
+      "aidc_percent": 0.0,
+      "igst_percent": 12.0,
+      "concessional_note": "Medical devices attract 7.5% BCD (plus 5% Health Cess under Finance Act 2020 on specified 9018-9022 medical devices, unless exempted!). IGST is typically 12% (5% for specified life-saving devices under CBIC Notification 50/2017)."
+    },
+    "import_policy": "Regulated / CDSCO Import License Mandatory",
+    "restrictions_and_notes": [
+      "CDSCO Medical Device Import License (Form MD-15) under Medical Devices Rules, 2017 is mandatory before customs clearance.",
+      "Health Cess of 5% ad valorem applies to Chapter 90.18-90.22 devices unless specifically exempted.",
+      "Legal Metrology (Packaged Commodities) Rules, 2011 (LMPC) registration & MRP/importer sticker compliance required for retail-packed devices.",
+      "ADC (Assistant Drug Controller) NOC is required at port via ICEGATE Single Window (SWIFT)."
+    ],
+    "key_documents": [
+      "Commercial Invoice & Packing List",
+      "Bill of Lading / Air Waybill",
+      "Valid CDSCO Form MD-15 Import License & Device Free Sale Certificate (FSC)",
+      "ISO 13485 Quality Management Certificate of Manufacturer",
+      "LMPC Importer Registration Certificate (if pre-packaged retail commodity)",
+      "Technical Brochure & Intended Use Declaration for ADC NOC"
+    ],
+    "verification_steps": [
+      "Verify exact 8-digit HSN under 9018 and Health Cess applicability on ICEGATE Trade Guide.",
+      "Confirm CDSCO risk class (Class A/B/C/D) and Form MD-15 validity on CDSCO SUGAM portal (https://cdscomdonline.gov.in).",
+      "Check CBIC Notification 50/2017-Customs (List 3 / medical exemptions) for IGST/BCD concessions."
+    ],
+    "source_citations": ["CBIC Customs Tariff Ch. 90", "CDSCO Medical Devices Rules 2017", "Finance Act 2020 Health Cess", "ICEGATE SWIFT ADC"]
+  },
+  {
+    "hsn_code": "85340000",
+    "chapter": "85",
+    "description": "Printed circuits (Bare PCBs - rigid, flexible, multilayer printed circuit boards)",
+    "keywords": ["pcb", "printed circuit board", "bare pcb", "multilayer pcb", "fpc", "fr4"],
+    "duty_structure": {
+      "bcd_percent": 0.0,
+      "sws_percent_on_bcd": 0.0,
+      "aidc_percent": 0.0,
+      "igst_percent": 18.0,
+      "concessional_note": "Bare PCBs under 85340000 attract 0% BCD (ITA-1 bound), whereas Populated PCBs (PCBA) classify under the respective apparatus part heading (e.g., 85177990 / 85049090 / 84733099) and may attract 10%-20% BCD!"
+    },
+    "import_policy": "Free",
+    "restrictions_and_notes": [
+      "CRITICAL CLASSIFICATION DISTINCTION: Bare unpopulated PCBs fall under 8534.00.00 (0% BCD). Populated PCBs (PCBA with mounted components) do NOT classify under 8534 and are assessed under the parent machine/telecom/power part heading.",
+      "Customs examination frequently checks Gerber/BOM/photos to confirm boards are unpopulated.",
+      "Ensure RoHS compliance declaration if used in BIS/E-waste covered finished goods."
+    ],
+    "key_documents": [
+      "Commercial Invoice & Packing List (explicitly stating 'Unpopulated Bare Printed Circuit Board')",
+      "Bill of Lading / Air Waybill",
+      "Product Photograph & Technical Specification (layer count, FR4/substrate, unpopulated status)",
+      "End-Use Declaration"
+    ],
+    "verification_steps": [
+      "Verify HSN 85340000 on ICEGATE Trade Guide and confirm zero BCD.",
+      "If boards have any mounted IC/resistor/capacitor, re-classify as PCBA under Chapter 84/85 parent sub-heading.",
+      "Check CBIC Tariff Chapter Note 4 to Section XVI / Note 6 to Chapter 85 for PCB definition."
+    ],
+    "source_citations": ["CBIC Customs Tariff Note 6 Ch. 85", "DGFT ITC-HS 8534", "ICEGATE Trade Guide"]
+  },
+  {
+    "hsn_code": "39269099",
+    "chapter": "39",
+    "description": "Other articles of plastics (Molded plastic enclosures, gaskets, industrial plastic parts)",
+    "keywords": ["plastic enclosure", "abs housing", "molded plastic", "plastic part", "gasket", "polymer", "pvc case"],
+    "duty_structure": {
+      "bcd_percent": 15.0,
+      "sws_percent_on_bcd": 10.0,
+      "aidc_percent": 0.0,
+      "igst_percent": 18.0,
+      "concessional_note": "General plastic articles under 39269099 attract 15% BCD (some specific parts of machinery/electronics may classify under Ch. 84/85 if exclusively designed as parts of those machines; verify Section XVI notes)."
+    },
+    "import_policy": "Free (Subject to Plastic Waste & Single-Use Plastic Rules)",
+    "restrictions_and_notes": [
+      "CPCB EPR registration under Plastic Waste Management Rules applies if importing plastic packaging or pre-packaged goods wrapped in plastic.",
+      "Single-Use Plastic (SUP) ban items are prohibited under MoEFCC notification.",
+      "If plastic housing is dedicated/identifiable solely for an electronic machine (e.g., medical or telecom enclosure), evaluate whether Ch. 85/90 parts heading provides lower duty and cleaner classification."
+    ],
+    "key_documents": [
+      "Commercial Invoice & Packing List (stating polymer grade e.g., ABS/PC and weight)",
+      "Bill of Lading / Air Waybill",
+      "Technical Drawing & Non-Single-Use-Plastic Declaration",
+      "CPCB Plastic EPR Certificate (for plastic packaging weight)"
+    ],
+    "verification_steps": [
+      "Verify HSN 39269099 vs specific machine-part HSN on ICEGATE Trade Guide.",
+      "Check CPCB Plastic Packaging EPR obligations on https://eprplastic.cpcb.gov.in.",
+      "Review DGFT Chapter 39 policy notes for prohibited single-use plastic articles."
+    ],
+    "source_citations": ["CBIC Customs Tariff Ch. 39", "CPCB Plastic Waste Management Rules", "DGFT ITC-HS Ch. 39"]
+  }
+]
